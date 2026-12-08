@@ -1,0 +1,9 @@
+,Missed (false negatives),Detected (true positives)
+GenHlth,2.64,3.74
+BMI,29.08,34.07
+Age,8.69,9.8
+HighBP,0.53,0.91
+HighChol,0.48,0.79
+DiffWalk,0.15,0.52
+PhysHlth,4.15,10.45
+Income,5.84,4.73

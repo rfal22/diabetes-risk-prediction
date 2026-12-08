@@ -1,0 +1,22 @@
+Feature,Coefficient,Odds ratio
+GenHlth,0.5423,1.7199
+BMI,0.4433,1.5578
+Age,0.4143,1.5133
+HighBP,0.3522,1.4222
+HighChol,0.2763,1.3182
+CholCheck,0.2381,1.2689
+HvyAlcoholConsump,-0.1744,0.84
+Sex,0.1342,1.1437
+Income,-0.0936,0.9107
+HeartDiseaseorAttack,0.0769,1.0799
+DiffWalk,0.0534,1.0548
+PhysHlth,-0.0461,0.9549
+MentHlth,-0.0437,0.9573
+Stroke,0.0342,1.0347
+AnyHealthcare,0.0266,1.0269
+Education,-0.0229,0.9773
+PhysActivity,-0.0117,0.9884
+Fruits,-0.0107,0.9893
+Smoker,-0.0073,0.9928
+NoDocbcCost,0.003,1.003
+Veggies,-0.0024,0.9976

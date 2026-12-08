@@ -1,0 +1,7 @@
+,0
+C,0.001
+Class Weight,balanced
+Decision Threshold,0.6164
+Solver,lbfgs
+Maximum Iterations,1000
+Training Time (seconds),0.7115
