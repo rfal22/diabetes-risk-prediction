@@ -1,0 +1,4 @@
+experiment,pr_auc,roc_auc,precision,recall,f1
+A_no_balancing,0.4487,0.8205,0.5868,0.1727,0.2668
+B_class_weights,0.4469,0.8206,0.3202,0.7962,0.4567
+C_smotenc,0.4311,0.8117,0.4582,0.3929,0.423
