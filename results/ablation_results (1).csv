@@ -1,0 +1,13 @@
+ablation,type,n_features,pr_auc,pr_auc_std,roc_auc,precision,recall,f1,delta_pr_auc,delta_f1
+Full model (reference),reference,21,0.434,0.0084,0.8153,0.3162,0.7798,0.4499,0.0,0.0
+Drop clinical_conditions,feature_group,17,0.4009,0.0088,0.7976,0.3003,0.7708,0.4323,-0.0331,-0.0177
+Drop lifestyle,feature_group,16,0.4302,0.0082,0.8133,0.3151,0.7786,0.4487,-0.0037,-0.0013
+Drop self_reported_health,feature_group,17,0.4063,0.0075,0.7964,0.3034,0.7612,0.4339,-0.0277,-0.0161
+Drop socioeconomic_access,feature_group,16,0.4311,0.0082,0.8126,0.315,0.7785,0.4485,-0.0029,-0.0015
+Drop demographics,feature_group,19,0.4206,0.009,0.8039,0.3119,0.7587,0.442,-0.0134,-0.0079
+Drop BMI,feature_group,20,0.3983,0.0086,0.7997,0.2997,0.7824,0.4334,-0.0357,-0.0165
+scale_pos_weight = 1,spw,21,0.4339,0.0082,0.8156,0.5758,0.1631,0.2541,-0.0001,-0.1958
+scale_pos_weight = 2,spw,21,0.4339,0.0083,0.8154,0.4561,0.4231,0.439,-0.0001,-0.0109
+scale_pos_weight = 3,spw,21,0.4341,0.0085,0.8155,0.3939,0.5879,0.4717,0.0001,0.0218
+scale_pos_weight = 5.538,spw,21,0.434,0.0084,0.8153,0.3162,0.7798,0.4499,0.0,0.0
+scale_pos_weight = 10,spw,21,0.4337,0.008,0.8152,0.2662,0.89,0.4098,-0.0002,-0.0401
