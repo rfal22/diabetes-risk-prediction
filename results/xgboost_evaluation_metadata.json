@@ -1,0 +1,24 @@
+{
+  "repository": "rfal22/diabetes-risk-prediction",
+  "commit": "2055f6c5db5d1a6749b30cd6d5c43480d56239eb",
+  "model_file": "models/xgb_final_class_weights.json",
+  "model_sha256": "640a59d05f4c966328daaccbe70a45386bc4b082a6e215ebd971e9643d790419",
+  "threshold_selection": "maximum F1 over precision_recall_curve thresholds on validation only; first maximum on ties",
+  "selected_threshold": 0.6061253547668457,
+  "selected_validation_f1": 0.47782916213229326,
+  "validation_records": 34421,
+  "test_records": 34422,
+  "shap_method": "exact native TreeSHAP, pred_contribs=True, approx_contribs=False; raw log-odds",
+  "shap_sample_size": 2000,
+  "shap_sample_seed": 42,
+  "shap_max_additivity_error": 4.76837158203125e-06,
+  "test_prediction_seconds": 0.25069078399997125,
+  "software": {
+    "python": "3.13.18",
+    "xgboost": "3.4.1",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "lr_note": "LR metrics and threshold are read from the group repository and already rounded; LR was not rerun."
+}
