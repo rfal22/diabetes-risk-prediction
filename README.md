@@ -73,3 +73,45 @@ from xgboost import XGBClassifier
 model = XGBClassifier()
 model.load_model("models/xgb_final_class_weights.json")
 ```
+
+
+## XGBoost: Final Evaluation and Explainability
+
+**Notebook:** `notebooks/xgboost_evaluation.ipynb`
+
+### How to run
+1. Open the notebook in Google Colab and select a CPU runtime.
+2. Run the first package-installation cell once.
+3. Select Runtime > Restart session and run all.
+4. Download the generated ZIP containing results and figures.
+
+The notebook downloads and verifies the existing model, shared data splits,
+and settings from commit `2055f6c5db5d1a6749b30cd6d5c43480d56239eb`.
+The model is loaded without retraining.
+
+### Evaluation protocol
+- Final model: `models/xgb_final_class_weights.json`.
+- Decision threshold: selected by maximizing F1 on validation only.
+- Full threshold precision is retained for predictions.
+- Final evaluation uses all 34,422 test records.
+- Threshold 0.50 is also reported as a predefined reference.
+- Metrics: accuracy, precision, recall, F1, ROC-AUC, and average precision.
+- PR-AUC is summarized using `average_precision_score`.
+- Exact native TreeSHAP explains a seed-42 stratified sample of 2,000 test records.
+- SHAP contributions are expressed in log-odds.
+- Error analysis compares false negatives with true positives and
+  false positives with true negatives.
+
+### Main outputs
+- `results/xgboost_test_metrics.csv`: final test metrics.
+- `results/xgboost_evaluation_metadata.json`: full threshold and software versions.
+- `results/xgboost_test_predictions.csv`: labels, scores, predictions, and error groups.
+- `results/xgboost_validation_*.csv`: threshold-selection results.
+- `results/xgboost_shap_*.csv`: SHAP values and feature importance.
+- `results/xgboost_error_*.csv` and `.json`: error-analysis results.
+- `figures/xgboost_*.png` and `.pdf`: threshold selection, confusion matrices,
+  ROC/PR curves, SHAP plots, and score distributions.
+
+All 17 code cells were successfully executed in Google Colab on CPU.
+Verified environment: Python 3.13.18, XGBoost 3.4.1, scikit-learn 1.6.1,
+NumPy 2.4.6, Pandas 2.2.3, and Matplotlib 3.11.2.
